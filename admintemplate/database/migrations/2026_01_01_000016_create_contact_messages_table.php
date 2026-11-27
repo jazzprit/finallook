@@ -16,6 +16,9 @@ return new class extends Migration
             $table->string('subject');
             $table->text('message');
             $table->string('status')->default('New'); // New, Read, Replied, Closed
+            $table->text('reply_message')->nullable();
+            $table->timestamp('replied_at')->nullable();
+            $table->foreignId('replied_by')->nullable()->constrained('users')->nullOnDelete();
             $table->timestamps();
         });
     }

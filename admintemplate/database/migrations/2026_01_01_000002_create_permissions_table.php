@@ -10,8 +10,8 @@ return new class extends Migration
     {
         Schema::create('permissions', function (Blueprint $table) {
             $table->id();
-            $table->string('module');
-            $table->string('action');
+            $table->string('module', 50);
+            $table->string('action', 50);
             $table->string('description')->nullable();
             $table->timestamps();
 
