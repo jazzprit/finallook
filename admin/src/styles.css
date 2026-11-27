@@ -1,0 +1,47 @@
+/* Global Styles for Admin Console */
+* {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif !important;
+  background-color: #F1F5F9;
+  color: #0F172A;
+}
+
+button, input, select, textarea, a, p, span, h1, h2, h3, h4, h5, h6, table, th, td {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+/* Universal Page Heading (h1): 1.3rem, font-weight: bold */
+h1 {
+  font-size: 1.3rem !important;
+  font-weight: bold !important;
+}
+
+/* Table Headers (th): 0.8rem, font-weight: bold */
+th {
+  font-size: 0.8rem !important;
+  font-weight: bold !important;
+}
+
+/* Table Cells (td): 0.8rem, font-weight: normal */
+td {
+  font-size: 0.8rem !important;
+  font-weight: normal !important;
+}
+
+/* Ensure no table cell data is rendered in bold */
+td *, td span, td p, td div, td strong, td b, table td * {
+  font-weight: normal !important;
+}
+
+/* Control Inputs, Selects, Buttons, and Badges: 0.8rem */
+input, select, textarea, button, .badge {
+  font-size: 0.8rem !important;
+}
+
+/* Darker borders for cards and tables */
+.border-slate-200, .border-slate-300 {
+  border-color: #CBD5E1 !important;
+}

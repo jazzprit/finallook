@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+@layer base {
+  body {
+    background-color: #F4EFE6;
+    color: #2C221E;
+    font-family: Arial, Helvetica, sans-serif !important;
+    @apply antialiased selection:bg-[#C87A1E] selection:text-[#F4EFE6];
+  }
+}
+
+button, input, select, textarea, a, p, span, h1, h2, h3, h4, h5, h6 {
+  font-family: Arial, Helvetica, sans-serif !important;
+}
+
+.glass-card {
+  background: rgba(234, 227, 210, 0.92);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(200, 122, 30, 0.25);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #C87A1E 0%, #9E5B0F 50%, #683804 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #D98A2B 0%, #C87A1E 100%);
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Final Look Barbershop - Admin Console</title>
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Arial', 'Helvetica', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              orange: '#EA580C',
+              'orange-light': '#F97316',
+              'orange-dark': '#C2410C',
+              bg: '#FFFFFF',
+              card: '#FFFFFF',
+              border: '#94A3B8',
+            },
+            amber: {
+              400: '#EA580C',
+              500: '#EA580C',
+              600: '#C2410C',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * {
+      font-family: Arial, Helvetica, sans-serif !important;
+    }
+    body {
+      background-color: #F1F5F9;
+      color: #0F172A;
+      font-family: Arial, Helvetica, sans-serif !important;
+    }
+    ::selection {
+      background-color: #EA580C;
+      color: #FFFFFF;
+    }
+    .card-border {
+      border: 2px solid #CBD5E1;
+    }
+    .card-border-dark {
+      border: 2px solid #94A3B8;
+    }
+  </style>
+</head>
+<body class="bg-slate-100 font-sans text-slate-950 antialiased font-semibold">
+  <app-root></app-root>
+</body>
+</html>

@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Final Look Barbershop",
+    "slug": "finallook-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F4EFE6"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.finallook.barbershop"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#F4EFE6"
+      },
+      "package": "com.finallook.barbershop"
+    },
+    "web": {
+      "favicon": "./assets/logo.png"
+    }
+  }
+}
